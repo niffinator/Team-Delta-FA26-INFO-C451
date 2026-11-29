@@ -118,13 +118,13 @@
 
                 <thead>
                     <tr>
-                        <th scope="col">Book ID</th>
-                        <th scope="col">Copy ID</th>
-                        <th scope="col">Title</th>
-                        <th scope="col">Author</th>
-                        <th scope="col">ISBN</th>
-                        <th scope="col">Call Number</th>
-                        <th scope="col">Availability</th>
+                        <th scope="col" style="padding: 10px">Book ID</th>
+                        <th scope="col" style="padding: 10px">Copy ID</th>
+                        <th scope="col" style="padding: 10px">Title</th>
+                        <th scope="col" style="padding: 10px">Author</th>
+                        <th scope="col" style="padding: 10px">ISBN</th>
+                        <th scope="col" style="padding: 10px">Call Number</th>
+                        <th scope="col" style="padding: 10px">Availability</th>
                     </tr>
                 </thead>
 
@@ -132,19 +132,19 @@
                 <tbody>
                     @foreach ($bookCopies as $copy)
                         <tr>
-                            <td>{{ $copy->book_id }}</td>
+                            <td style="padding: 10px">{{ $copy->book_id }}</td>
 
-                            <td>{{ $copy->copy_id }}</td>
+                            <td style="padding: 10px">{{ $copy->copy_id }}</td>
 
-                            <td>{{ $copy->book->title }}</td>
+                            <td style="padding: 10px">{{ $copy->book->title }}</td>
 
-                            <td>{{ $copy->book->author }}</td>
+                            <td style="padding: 10px">{{ $copy->book->author }}</td>
 
-                            <td>{{ $copy->book->ISBN }}</td>
+                            <td style="padding: 10px">{{ $copy->book->ISBN }}</td>
 
-                            <td>{{ $copy->call_number }}</td>
+                            <td style="padding: 10px">{{ $copy->call_number }}</td>
 
-                            <td>{{ $copy->status }}</td>
+                            <td style="padding: 10px">{{ $copy->status }}</td>
                         </tr>
                     @endforeach
                 </tbody>
