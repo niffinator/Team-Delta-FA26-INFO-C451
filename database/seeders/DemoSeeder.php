@@ -3600,6 +3600,3010 @@ class DemoSeeder extends Seeder
                 
 
             // =============
+            // Book Copies provided by Google Gemini (Dewey Decimal Classification)
+            // -------------
+
+            DB::table('book_copies')->insert([
+                'book_id' => $duneId,
+                'call_number' => '813.08762 HERB',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $duneMessiahId,
+                'call_number' => '813.08762 HERB',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $childrenOfDuneId,
+                'call_number' => '813.08762 HERB',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $foundationId,
+                'call_number' => '813.08762 ASIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $foundationAndEmpireId,
+                'call_number' => '813.08762 ASIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $secondFoundationId,
+                'call_number' => '813.08762 ASIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $iRobotId,
+                'call_number' => '813.08762 ASIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCavesOfSteelId,
+                'call_number' => '813.08762 ASIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $snowCrashId,
+                'call_number' => '813.08762 STEP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $cryptonomiconId,
+                'call_number' => '813.08762 STEP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDiamondAgeId,
+                'call_number' => '813.08762 STEP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $anathemId,
+                'call_number' => '813.08762 STEP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $sevenevesId,
+                'call_number' => '813.08762 STEP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $countZeroId,
+                'call_number' => '813.08762 GIBS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $monaLisaOverdriveId,
+                'call_number' => '813.08762 GIBS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $patternRecognitionId,
+                'call_number' => '813.08762 GIBS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePeripheralId,
+                'call_number' => '813.08762 GIBS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLeftHandOfDarknessId,
+                'call_number' => '813.08762 LEGU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDispossessedId,
+                'call_number' => '813.08762 LEGU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLatheOfHeavenId,
+                'call_number' => '813.08762 LEGU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $hyperionId,
+                'call_number' => '813.08762 SIMM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theFallOfHyperionId,
+                'call_number' => '813.08762 SIMM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $endersGameId,
+                'call_number' => '813.08762 CARD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $speakerForTheDeadId,
+                'call_number' => '813.08762 CARD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theThreeBodyProblemId,
+                'call_number' => '895.136 LIU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDarkForestId,
+                'call_number' => '895.136 LIU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $deathsEndId,
+                'call_number' => '895.136 LIU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $doAndroidsDreamOfElectricSheepId,
+                'call_number' => '813.08762 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $ubikId,
+                'call_number' => '813.08762 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theManInTheHighCastleId,
+                'call_number' => '813.08762 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aScannerDarklyId,
+                'call_number' => '813.08762 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMartianId,
+                'call_number' => '813.08762 WEIR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $projectHailMaryId,
+                'call_number' => '813.08762 WEIR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $artemisId,
+                'call_number' => '813.08762 WEIR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $childhoodsEndId,
+                'call_number' => '823.08762 CLAR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $rendezvousWithRamaId,
+                'call_number' => '823.08762 CLAR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theForeverWarId,
+                'call_number' => '813.08762 HALD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $ringworldId,
+                'call_number' => '813.08762 NIVE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $starshipTroopersId,
+                'call_number' => '813.08762 HEIN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $strangerInAStrangeLandId,
+                'call_number' => '813.08762 HEIN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMoonIsAHarshMistressId,
+                'call_number' => '813.08762 HEIN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $alteredCarbonId,
+                'call_number' => '823.08762 MORG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $leviathanWakesId,
+                'call_number' => '813.08762 CORE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $calibansWarId,
+                'call_number' => '813.08762 CORE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $abaddonsGateId,
+                'call_number' => '813.08762 CORE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $kindredId,
+                'call_number' => '813.08762 BUTL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $parableOfTheSowerId,
+                'call_number' => '813.08762 BUTL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $dawnId,
+                'call_number' => '813.08762 BUTL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHitchhikersGuideToTheGalaxyId,
+                'call_number' => '823.08762 ADAM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theRestaurantAtTheEndOfTheUniverseId,
+                'call_number' => '823.08762 ADAM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oldMansWarId,
+                'call_number' => '813.08762 SCAL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $redshirtsId,
+                'call_number' => '813.08762 SCAL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $childrenOfTimeId,
+                'call_number' => '823.08762 TCHA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $blindsightId,
+                'call_number' => '813.08762 WATT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aFireUponTheDeepId,
+                'call_number' => '813.08762 VING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aDeepnessInTheSkyId,
+                'call_number' => '813.08762 VING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $stationElevenId,
+                'call_number' => '813.08762 MAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $seaOfTranquilityId,
+                'call_number' => '813.08762 MAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $darkMatterId,
+                'call_number' => '813.08762 CROU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $recursionId,
+                'call_number' => '813.08762 CROU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $allSystemsRedId,
+                'call_number' => '813.08762 WELL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $ancillaryJusticeId,
+                'call_number' => '813.08762 LECK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aMemoryCalledEmpireId,
+                'call_number' => '813.08762 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theFifthSeasonId,
+                'call_number' => '813.08766 JEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theObeliskGateId,
+                'call_number' => '813.08766 JEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStoneSkyId,
+                'call_number' => '813.08766 JEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theFellowshipOfTheRingId,
+                'call_number' => '823.08766 TOLK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theTwoTowersId,
+                'call_number' => '823.08766 TOLK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theReturnOfTheKingId,
+                'call_number' => '823.08766 TOLK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSilmarillionId,
+                'call_number' => '823.08766 TOLK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aGameOfThronesId,
+                'call_number' => '813.08766 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aClashOfKingsId,
+                'call_number' => '813.08766 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aStormOfSwordsId,
+                'call_number' => '813.08766 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aFeastForCrowsId,
+                'call_number' => '813.08766 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aDanceWithDragonsId,
+                'call_number' => '813.08766 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theNameOfTheWindId,
+                'call_number' => '813.08766 ROTH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theWiseMansFearId,
+                'call_number' => '813.08766 ROTH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theWayOfKingsId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $wordsOfRadianceId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oathbringerId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $rhythmOfWarId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mistbornTheFinalEmpireId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theWellOfAscensionId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHeroOfAgesId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $warbreakerId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $elantrisId,
+                'call_number' => '813.08766 SAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $americanGodsId,
+                'call_number' => '823.08766 GAIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $neverwhereId,
+                'call_number' => '823.08766 GAIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $stardustId,
+                'call_number' => '823.08766 GAIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theOceanAtTheEndOfTheLaneId,
+                'call_number' => '823.08766 GAIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $coralineId,
+                'call_number' => '823.08766 GAIM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $goodOmensId,
+                'call_number' => '823.08766 PRAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theColourOfMagicId,
+                'call_number' => '823.08766 PRAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mortId,
+                'call_number' => '823.08766 PRAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $guardsGuardsId,
+                'call_number' => '823.08766 PRAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $smallGodsId,
+                'call_number' => '823.08766 PRAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $goingPostalId,
+                'call_number' => '823.08766 PRAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aWizardOfEarthseaId,
+                'call_number' => '813.08766 LEGU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theTombsOfAtuanId,
+                'call_number' => '813.08766 LEGU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theFarthestShoreId,
+                'call_number' => '813.08766 LEGU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLiesOfLockeLamoraId,
+                'call_number' => '813.08766 LYNC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $redSeasUnderRedSkiesId,
+                'call_number' => '813.08766 LYNC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBladeItselfId,
+                'call_number' => '823.08766 ABER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $beforeTheyAreHangedId,
+                'call_number' => '823.08766 ABER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lastArgumentOfKingsId,
+                'call_number' => '823.08766 ABER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $assassinsApprenticeId,
+                'call_number' => '813.08766 HOBB',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $royalAssassinId,
+                'call_number' => '813.08766 HOBB',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $assassinsQuestId,
+                'call_number' => '813.08766 HOBB',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $jonathanStrangeAndMrNorrellId,
+                'call_number' => '823.08766 CLAR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $piranesiId,
+                'call_number' => '823.08766 CLAR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $circeId,
+                'call_number' => '813.08766 MILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSongOfAchillesId,
+                'call_number' => '813.08766 MILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theNightCircusId,
+                'call_number' => '813.08766 MORG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStarlessSeaId,
+                'call_number' => '813.08766 MORG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePrioryOfTheOrangeTreeId,
+                'call_number' => '823.08766 SHAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePoppyWarId,
+                'call_number' => '813.08766 KUAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $babelId,
+                'call_number' => '813.08766 KUAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $gardensOfTheMoonId,
+                'call_number' => '813.08766 ERIK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $deadhouseGatesId,
+                'call_number' => '813.08766 ERIK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $memoriesOfIceId,
+                'call_number' => '813.08766 ERIK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLastWishId,
+                'call_number' => '891.8538 SAPK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $swordOfDestinyId,
+                'call_number' => '891.8538 SAPK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bloodOfElvesId,
+                'call_number' => '891.8538 SAPK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBearAndTheNightingaleId,
+                'call_number' => '813.08766 ARDE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $toKillAMockingbirdId,
+                'call_number' => '813.6 LEE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $goSetAWatchmanId,
+                'call_number' => '813.6 LEE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $animalFarmId,
+                'call_number' => '823.5 ORWE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $braveNewWorldId,
+                'call_number' => '823.08762 HUXL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHandmaidsTaleId,
+                'call_number' => '813.08762 ATWO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theTestamentsId,
+                'call_number' => '813.08762 ATWO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oryxAndCrakeId,
+                'call_number' => '813.08762 ATWO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theRoadId,
+                'call_number' => '813.08762 MCCA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bloodMeridianId,
+                'call_number' => '813.0874 MCCA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $noCountryForOldMenId,
+                'call_number' => '813.0872 MCCA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $allThePrettyHorsesId,
+                'call_number' => '813.0874 MCCA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGreatGatsbyId,
+                'call_number' => '813.52 FITZ',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $tenderIsTheNightId,
+                'call_number' => '813.52 FITZ',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCatcherInTheRyeId,
+                'call_number' => '813.52 SALI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $frannyAndZooeyId,
+                'call_number' => '813.6 SALI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $prideAndPrejudiceId,
+                'call_number' => '823.085 AUST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $senseAndSensibilityId,
+                'call_number' => '823.085 AUST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $emmaId,
+                'call_number' => '823.085 AUST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $persuasionId,
+                'call_number' => '823.085 AUST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $northangerAbbeyId,
+                'call_number' => '823.085 AUST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mansfieldParkId,
+                'call_number' => '823.5 AUST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $janeEyreId,
+                'call_number' => '823.5 BRON',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $wutheringHeightsId,
+                'call_number' => '823.5 BRON',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $frankensteinId,
+                'call_number' => '823.08738 SHEL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $draculaId,
+                'call_number' => '823.08738 STOK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePictureOfDorianGrayId,
+                'call_number' => '823.5 WILD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theShiningId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $itId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStandId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $petSemataryId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $miseryId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $carrieId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $salemsLotId,
+                'call_number' => '813.08738 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGreenMileId,
+                'call_number' => '813.6 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHauntingOfHillHouseId,
+                'call_number' => '813.08738 JACK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $weHaveAlwaysLivedInTheCastleId,
+                'call_number' => '813.08738 JACK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $houseOfLeavesId,
+                'call_number' => '813.08738 DANI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mexicanGothicId,
+                'call_number' => '813.08738 MORE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $interviewWithTheVampireId,
+                'call_number' => '813.08738 RICE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theExorcistId,
+                'call_number' => '813.08738 BLAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $andThenThereWereNoneId,
+                'call_number' => '823.0872 CHRI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $murderOnTheOrientExpressId,
+                'call_number' => '823.0872 CHRI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMurderOfRogerAckroydId,
+                'call_number' => '823.0872 CHRI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $deathOnTheNileId,
+                'call_number' => '823.0872 CHRI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $crookedHouseId,
+                'call_number' => '823.0872 CHRI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHoundOfTheBaskervillesId,
+                'call_number' => '823.0872 DOYL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aStudyInScarletId,
+                'call_number' => '823.0872 DOYL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSignOfTheFourId,
+                'call_number' => '823.0872 DOYL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBigSleepId,
+                'call_number' => '813.0872 CHAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLongGoodbyeId,
+                'call_number' => '813.0872 CHAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMalteseFalconId,
+                'call_number' => '813.0872 HAMM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $goneGirlId,
+                'call_number' => '813.0872 FLYN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $sharpObjectsId,
+                'call_number' => '813.0872 FLYN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $darkPlacesId,
+                'call_number' => '813.0872 FLYN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGirlWithTheDragonTattooId,
+                'call_number' => '839.738 LARS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGirlWhoPlayedWithFireId,
+                'call_number' => '839.738 LARS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSilenceOfTheLambsId,
+                'call_number' => '813.0872 HARR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $redDragonId,
+                'call_number' => '813.0872 HARR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDaVinciCodeId,
+                'call_number' => '813.0872 BROW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $angelsAndDemonsId,
+                'call_number' => '813.0872 BROW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSilentPatientId,
+                'call_number' => '823.0872 MICH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGirlOnTheTrainId,
+                'call_number' => '823.0872 HAWK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $inTheWoodsId,
+                'call_number' => '823.0872 FREN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLikenessId,
+                'call_number' => '823.0872 FREN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theThursdayMurderClubId,
+                'call_number' => '823.0872 OSMA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSecretHistoryId,
+                'call_number' => '813.0872 TART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGoldfinchId,
+                'call_number' => '813.6 TART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oneHundredYearsOfSolitudeId,
+                'call_number' => '863.64 GARC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $loveInTheTimeOfCholeraId,
+                'call_number' => '863.64 GARC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $chronicleOfADeathForetoldId,
+                'call_number' => '863.64 GARC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theShadowOfTheWindId,
+                'call_number' => '863.7 RUIZ',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $kafkaOnTheShoreId,
+                'call_number' => '895.635 MURA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $norwegianWoodId,
+                'call_number' => '895.635 MURA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theWindUpBirdChronicleId,
+                'call_number' => '895.635 MURA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $hardBoiledWonderlandAndTheEndOfTheWorldId,
+                'call_number' => '895.635 MURA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $crimeAndPunishmentId,
+                'call_number' => '891.733 DOST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBrothersKaramazovId,
+                'call_number' => '891.733 DOST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theIdiotId,
+                'call_number' => '891.733 DOST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $notesFromUndergroundId,
+                'call_number' => '891.733 DOST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $warAndPeaceId,
+                'call_number' => '891.733 TOLS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $annaKareninaId,
+                'call_number' => '891.733 TOLS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDeathOfIvanIlyichId,
+                'call_number' => '891.733 TOLS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCountOfMonteCristoId,
+                'call_number' => '843.7 DUMA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theThreeMusketeersId,
+                'call_number' => '843.7 DUMA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lesMiserablesId,
+                'call_number' => '843.7 HUGO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHunchbackOfNotreDameId,
+                'call_number' => '843.7 HUGO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $donQuixoteId,
+                'call_number' => '863.3 DECE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mobyDickId,
+                'call_number' => '813.6 MELV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theOdysseyId,
+                'call_number' => '883.01 HOME',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theIliadId,
+                'call_number' => '883.01 HOME',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $slaughterhouseFiveId,
+                'call_number' => '813.08762 VONN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $catsCradleId,
+                'call_number' => '813.52 VONN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $breakfastOfChampionsId,
+                'call_number' => '813.52 VONN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSirensOfTitanId,
+                'call_number' => '813.08762 VONN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGrapesOfWrathId,
+                'call_number' => '813.081 STEI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $eastOfEdenId,
+                'call_number' => '813.52 STEI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $ofMiceAndMenId,
+                'call_number' => '813.52 STEI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $canneryRowId,
+                'call_number' => '813.6 STEI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theAlchemistId,
+                'call_number' => '813.6 COEL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lifeOfPiId,
+                'call_number' => '813.6 MART',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theKiteRunnerId,
+                'call_number' => '813.081 HOSS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aThousandSplendidSunsId,
+                'call_number' => '813.081 HOSS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBookThiefId,
+                'call_number' => '813.081 ZUSA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $allTheLightWeCannotSeeId,
+                'call_number' => '813.081 DOER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $cloudCuckooLandId,
+                'call_number' => '813.081 DOER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theNightingaleId,
+                'call_number' => '813.081 HANN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theFourWindsId,
+                'call_number' => '813.081 HANN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePillarsOfTheEarthId,
+                'call_number' => '813.081 FOLL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $worldWithoutEndId,
+                'call_number' => '813.081 FOLL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $wolfHallId,
+                'call_number' => '823.081 MANT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bringUpTheBodiesId,
+                'call_number' => '823.081 MANT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $pachinkoId,
+                'call_number' => '813.081 LEE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $homegoingId,
+                'call_number' => '813.081 GYAS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $belovedId,
+                'call_number' => '813.081 MORR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $songOfSolomonId,
+                'call_number' => '813.6 MORR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBluestEyeId,
+                'call_number' => '813.6 MORR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $invisibleManId,
+                'call_number' => '813.52 ELLI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theirEyesWereWatchingGodId,
+                'call_number' => '813.52 HURS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theColorPurpleId,
+                'call_number' => '813.52 WALK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $nativeSonId,
+                'call_number' => '813.52 WRIG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theOldManAndTheSeaId,
+                'call_number' => '813.52 HEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSunAlsoRisesId,
+                'call_number' => '813.52 HEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aFarewellToArmsId,
+                'call_number' => '813.52 HEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $forWhomTheBellTollsId,
+                'call_number' => '813.081 HEMI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStrangerId,
+                'call_number' => '843.912 CAMU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePlagueId,
+                'call_number' => '843.912 CAMU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMythOfSisyphusId,
+                'call_number' => '142.78 CAMU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theTrialId,
+                'call_number' => '813.52 KAFK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMetamorphosisId,
+                'call_number' => '813.52 KAFK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCastleId,
+                'call_number' => '813.52 KAFK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lolitaId,
+                'call_number' => '813.52 NABO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $paleFireId,
+                'call_number' => '813.6 NABO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMasterAndMargaritaId,
+                'call_number' => '891.7342 BULG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $doctorZhivagoId,
+                'call_number' => '891.7342 PAST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theUnbearableLightnessOfBeingId,
+                'call_number' => '891.8635 KUND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theNameOfTheRoseId,
+                'call_number' => '853.914 ECO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $foucaultsPendulumId,
+                'call_number' => '853.914 ECO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $ifOnAWintersNightATravelerId,
+                'call_number' => '853.914 CALV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $invisibleCitiesId,
+                'call_number' => '853.914 CALV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $midnightsChildrenId,
+                'call_number' => '813.6 RUSH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSatanicVersesId,
+                'call_number' => '813.6 RUSH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGodOfSmallThingsId,
+                'call_number' => '813.6 ROY',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aFineBalanceId,
+                'call_number' => '813.081 MIST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $whiteTeethId,
+                'call_number' => '823.6 SMIT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $onBeautyId,
+                'call_number' => '823.6 SMIT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $atonementId,
+                'call_number' => '823.081 MCEW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $neverLetMeGoId,
+                'call_number' => '823.08762 ISHI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theRemainsOfTheDayId,
+                'call_number' => '823.081 ISHI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $klaraAndTheSunId,
+                'call_number' => '823.08762 ISHI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $cloudAtlasId,
+                'call_number' => '823.08762 MITC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBoneClocksId,
+                'call_number' => '823.08766 MITC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $infiniteJestId,
+                'call_number' => '813.6 WALL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $whiteNoiseId,
+                'call_number' => '813.6 DELI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $underworldId,
+                'call_number' => '813.6 DELI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $gravitysRainbowId,
+                'call_number' => '813.6 PYNC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCryingOfLot49Id,
+                'call_number' => '813.6 PYNC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $middlemarchId,
+                'call_number' => '823.5 ELIO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $greatExpectationsId,
+                'call_number' => '823.5 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aTaleOfTwoCitiesId,
+                'call_number' => '823.081 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oliverTwistId,
+                'call_number' => '823.5 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $davidCopperfieldId,
+                'call_number' => '823.5 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bleakHouseId,
+                'call_number' => '823.5 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aChristmasCarolId,
+                'call_number' => '823.5 DICK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theAdventuresOfHuckleberryFinnId,
+                'call_number' => '813.52 TWAI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theAdventuresOfTomSawyerId,
+                'call_number' => '813.6 TWAI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $treasureIslandId,
+                'call_number' => '823.6 STEV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $strangeCaseOfDrJekyllAndMrHydeId,
+                'call_number' => '823.08738 STEV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $heartOfDarknessId,
+                'call_number' => '823.5 CONR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lordOfTheFliesId,
+                'call_number' => '823.5 GOLD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aClockworkOrangeId,
+                'call_number' => '823.08762 BURG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oneFlewOverTheCuckoosNestId,
+                'call_number' => '813.52 KESE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBellJarId,
+                'call_number' => '813.52 PLAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $onTheRoadId,
+                'call_number' => '813.52 KERO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $sapiensId,
+                'call_number' => '909 HARA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $homoDeusId,
+                'call_number' => '303.49 HARA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $gunsGermsAndSteelId,
+                'call_number' => '303.4 DIAM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $collapseId,
+                'call_number' => '304.2 DIAM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thinkingFastAndSlowId,
+                'call_number' => '153.42 KAHN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $atomicHabitsId,
+                'call_number' => '158.1 CLEA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePowerOfHabitId,
+                'call_number' => '152.33 DUHI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $deepWorkId,
+                'call_number' => '650.1 NEWP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $digitalMinimalismId,
+                'call_number' => '303.4833 NEWP',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mansSearchForMeaningId,
+                'call_number' => '150.195 FRAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $meditationsId,
+                'call_number' => '188 AURE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lettersFromAStoicId,
+                'call_number' => '188 SENE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theRepublicId,
+                'call_number' => '321.07 PLAT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $nicomacheanEthicsId,
+                'call_number' => '171.3 ARIS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePrinceId,
+                'call_number' => '320.1 MACH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theArtOfWarId,
+                'call_number' => '355.02 TZU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aBriefHistoryOfTimeId,
+                'call_number' => '523.1 HAWK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGrandDesignId,
+                'call_number' => '523.1 HAWK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $cosmosId,
+                'call_number' => '520 SAGA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDemonHauntedWorldId,
+                'call_number' => '001.9 SAGA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $paleBlueDotId,
+                'call_number' => '520 SAGA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $astrophysicsForPeopleInAHurryId,
+                'call_number' => '523.01 TYSO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSelfishGeneId,
+                'call_number' => '576.82 DAWK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBlindWatchmakerId,
+                'call_number' => '576.82 DAWK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $onTheOriginOfSpeciesId,
+                'call_number' => '576.82 DARW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $silentSpringId,
+                'call_number' => '363.7384 CARS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aShortHistoryOfNearlyEverythingId,
+                'call_number' => '500 BRYS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aWalkInTheWoodsId,
+                'call_number' => '917.40443 BRYS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theImmortalLifeOfHenriettaLacksId,
+                'call_number' => '616.02774 SKLO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $educatedId,
+                'call_number' => '371.042 WEST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $becomingId,
+                'call_number' => '973.932092 OBAM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bornACrimeId,
+                'call_number' => '792.7028 NOAH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGlassCastleId,
+                'call_number' => '813.6 WALL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $whenBreathBecomesAirId,
+                'call_number' => '617.48092 KALA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $cryingInHMartId,
+                'call_number' => '782.42166 ZAUN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $intoThinAirId,
+                'call_number' => '796.522 KRAK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $intoTheWildId,
+                'call_number' => '917.98045 KRAK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $inColdBloodId,
+                'call_number' => '364.1523 CAPO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDevilInTheWhiteCityId,
+                'call_number' => '364.1523 LARS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $deadWakeId,
+                'call_number' => '940.4514 LARS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSplendidAndTheVileId,
+                'call_number' => '940.5341 LARS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $unbrokenId,
+                'call_number' => '940.547252 HILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $seabiscuitId,
+                'call_number' => '798.4009 HILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBoysInTheBoatId,
+                'call_number' => '797.123 BROW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $steveJobsId,
+                'call_number' => '338.761004 ISAA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $leonardoDaVinciId,
+                'call_number' => '709.2 ISAA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCodeBreakerId,
+                'call_number' => '572.86 ISAA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $teamOfRivalsId,
+                'call_number' => '973.7092 GOOD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $alexanderHamiltonId,
+                'call_number' => '973.4092 CHER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $grantId,
+                'call_number' => '973.82092 CHER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theWarmthOfOtherSunsId,
+                'call_number' => '304.8097 WILK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $casteId,
+                'call_number' => '305.5122 WILK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $sayNothingId,
+                'call_number' => '941.60824 KEEF',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $empireOfPainId,
+                'call_number' => '362.293 KEEF',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $badBloodId,
+                'call_number' => '364.163 CARR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBigShortId,
+                'call_number' => '332.645 LEWI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $moneyballId,
+                'call_number' => '796.357 LEWI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $flashBoysId,
+                'call_number' => '332.6427 LEWI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $outliersId,
+                'call_number' => '302.1 GLAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theTippingPointId,
+                'call_number' => '302 GLAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $blinkId,
+                'call_number' => '153.44 GLAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $talkingToStrangersId,
+                'call_number' => '302.2 GLAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $quietId,
+                'call_number' => '155.232 CAIN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $gritId,
+                'call_number' => '155.232 DUCK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mindsetId,
+                'call_number' => '153.8 DWEC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBodyKeepsTheScoreId,
+                'call_number' => '616.8521 VAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHungerGamesId,
+                'call_number' => '813.6 COLL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $catchingFireId,
+                'call_number' => '813.6 COLL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $mockingjayId,
+                'call_number' => '813.6 COLL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGoldenCompassId,
+                'call_number' => '823.08766 PULL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSubtleKnifeId,
+                'call_number' => '823.08766 PULL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theAmberSpyglassId,
+                'call_number' => '823.08766 PULL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLightningThiefId,
+                'call_number' => '813.08766 RIOR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSeaOfMonstersId,
+                'call_number' => '813.08766 RIOR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $sixOfCrowsId,
+                'call_number' => '813.08766 BARD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $crookedKingdomId,
+                'call_number' => '813.08766 BARD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $shadowAndBoneId,
+                'call_number' => '813.08766 BARD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $normalPeopleId,
+                'call_number' => '823.6 ROON',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $conversationsWithFriendsId,
+                'call_number' => '823.6 ROON',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $beautifulWorldWhereAreYouId,
+                'call_number' => '823.6 ROON',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aLittleLifeId,
+                'call_number' => '813.6 YANA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePeopleInTheTreesId,
+                'call_number' => '813.6 YANA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $tomorrowAndTomorrowAndTomorrowId,
+                'call_number' => '813.6 ZEVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStoriedLifeOfAJFikryId,
+                'call_number' => '813.6 ZEVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMidnightLibraryId,
+                'call_number' => '823.08766 HAIG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theInvisibleLifeOfAddieLaRueId,
+                'call_number' => '813.08766 SCHW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aDarkerShadeOfMagicId,
+                'call_number' => '813.08766 SCHW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $viciousId,
+                'call_number' => '813.08762 SCHW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $eleanorOliphantIsCompletelyFineId,
+                'call_number' => '823.6 HONE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aManCalledOveId,
+                'call_number' => '839.738 BACK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $anxiousPeopleId,
+                'call_number' => '839.738 BACK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $beartownId,
+                'call_number' => '839.738 BACK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $whereTheCrawdadsSingId,
+                'call_number' => '813.0872 OWEN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $littleFiresEverywhereId,
+                'call_number' => '813.6 NG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $everythingINeverToldYouId,
+                'call_number' => '813.6 NG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $suchAFunAgeId,
+                'call_number' => '813.6 REID',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theVanishingHalfId,
+                'call_number' => '813.081 BENN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMothersId,
+                'call_number' => '813.6 BENN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thereThereId,
+                'call_number' => '813.6 ORAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theOverstoryId,
+                'call_number' => '813.6 POWE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bewildermentId,
+                'call_number' => '813.6 POWE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lincolnInTheBardoId,
+                'call_number' => '813.081 SAUN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $tenthOfDecemberId,
+                'call_number' => '813.6 SAUN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theUndergroundRailroadId,
+                'call_number' => '813.081 WHIT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theNickelBoysId,
+                'call_number' => '813.081 WHIT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSympathizerId,
+                'call_number' => '813.081 NGUY',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $americanahId,
+                'call_number' => '813.6 ADIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $halfOfAYellowSunId,
+                'call_number' => '813.081 ADIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $purpleHibiscusId,
+                'call_number' => '813.6 ADIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $myBrilliantFriendId,
+                'call_number' => '853.914 FERR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStoryOfANewNameId,
+                'call_number' => '853.914 FERR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thoseWhoLeaveAndThoseWhoStayId,
+                'call_number' => '853.914 FERR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStoryOfTheLostChildId,
+                'call_number' => '853.914 FERR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $driveYourPlowOverTheBonesOfTheDeadId,
+                'call_number' => '891.8538 TOKA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $flightsId,
+                'call_number' => '891.8538 TOKA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theVegetarianId,
+                'call_number' => '895.735 KANG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $humanActsId,
+                'call_number' => '895.735 KANG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $beforeTheCoffeeGetsColdId,
+                'call_number' => '895.636 KAWA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $convenienceStoreWomanId,
+                'call_number' => '895.636 MURA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thehousekeeperAndTheProfessorId,
+                'call_number' => '895.635 OGAW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMemoryPoliceId,
+                'call_number' => '895.635 OGAW',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $hamnetId,
+                'call_number' => '813.081 OFAR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMarriagePortraitId,
+                'call_number' => '813.081 OFAR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $demonCopperheadId,
+                'call_number' => '813.6 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePoisonwoodBibleId,
+                'call_number' => '813.081 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $prodigalSummerId,
+                'call_number' => '813.6 KING',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $lessonsInChemistryId,
+                'call_number' => '813.081 GARM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $daisyJonesAndTheSixId,
+                'call_number' => '813.081 REID',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSevenHusbandsOfEvelynHugoId,
+                'call_number' => '813.081 REID',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $malibuRisingId,
+                'call_number' => '813.081 REID',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $carrieSotoIsBackId,
+                'call_number' => '813.081 REID',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $beachReadId,
+                'call_number' => '813.085 HENR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $peopleWeMeetOnVacationId,
+                'call_number' => '813.085 HENR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bookLoversId,
+                'call_number' => '813.085 HENR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $happyPlaceId,
+                'call_number' => '813.085 HENR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLoveHypothesisId,
+                'call_number' => '813.085 HAZE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $redWhiteAndRoyalBlueId,
+                'call_number' => '813.085 MCQU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $oneLastStopId,
+                'call_number' => '813.085 MCQU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSongOfTheLionessAlannaId,
+                'call_number' => '813.08766 PIER',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHouseInTheCeruleanSeaId,
+                'call_number' => '813.08766 KLUN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $underTheWhisperingDoorId,
+                'call_number' => '813.08766 KLUN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $legendsAndLattesId,
+                'call_number' => '813.08766 BALD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $bookshopsAndBonedustId,
+                'call_number' => '813.08766 BALD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $gideonTheNinthId,
+                'call_number' => '813.08762 MUIR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $harrowTheNinthId,
+                'call_number' => '813.08762 MUIR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $nonaTheNinthId,
+                'call_number' => '813.08762 MUIR',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theGoblinEmperorId,
+                'call_number' => '813.08766 ADDI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $uprootedId,
+                'call_number' => '813.08766 NOVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $spinningSilverId,
+                'call_number' => '813.08766 NOVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aDeadlyEducationId,
+                'call_number' => '813.08766 NOVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCityAndTheCityId,
+                'call_number' => '823.08762 MIEV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $perdidoStreetStationId,
+                'call_number' => '823.08766 MIEV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $embassytownId,
+                'call_number' => '823.08762 MIEV',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $annihilationId,
+                'call_number' => '813.08762 VAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $authorityId,
+                'call_number' => '813.08762 VAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $acceptanceId,
+                'call_number' => '813.08762 VAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $borneId,
+                'call_number' => '813.08762 VAND',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePlayerOfGamesId,
+                'call_number' => '823.08762 BANK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $considerPhlebasId,
+                'call_number' => '823.08762 BANK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $useOfWeaponsId,
+                'call_number' => '823.08762 BANK',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aCanticleForLeibowitzId,
+                'call_number' => '813.08762 MILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStarsMyDestinationId,
+                'call_number' => '813.08762 BEST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDemolishedManId,
+                'call_number' => '813.08762 BEST',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $solarisId,
+                'call_number' => '891.85373 LEM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $roadsidePicnicId,
+                'call_number' => '891.7344 STRU',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theBookOfTheNewSunShadowAndClawId,
+                'call_number' => '813.08762 WOLF',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $swordAndCitadelId,
+                'call_number' => '813.08762 WOLF',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSparrowId,
+                'call_number' => '813.08762 RUSS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $doomsdayBookId,
+                'call_number' => '813.08762 WILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $toSayNothingOfTheDogId,
+                'call_number' => '813.08762 WILL',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $shardsOfHonorId,
+                'call_number' => '813.08762 BUJO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $barrayarId,
+                'call_number' => '813.08762 BUJO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theCurseOfChalionId,
+                'call_number' => '813.08766 BUJO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $paladinOfSoulsId,
+                'call_number' => '813.08766 BUJO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $thePrincessBrideId,
+                'call_number' => '813.08766 GOLD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theNeverendingStoryId,
+                'call_number' => '833.914 ENDE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theLastUnicornId,
+                'call_number' => '813.08766 BEAG',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $watershipDownId,
+                'call_number' => '813.08766 ADAM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $redwallId,
+                'call_number' => '813.08766 JACQ',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theOnceAndFutureKingId,
+                'call_number' => '823.08766 WHIT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $rebeccaId,
+                'call_number' => '823.0872 DUMA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $myCousinRachelId,
+                'call_number' => '823.0872 DUMA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theTalentedMrRipleyId,
+                'call_number' => '813.0872 HIGH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $strangersOnATrainId,
+                'call_number' => '813.0872 HIGH',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theSpyWhoCameInFromTheColdId,
+                'call_number' => '823.0872 LECA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $tinkerTailorSoldierSpyId,
+                'call_number' => '823.0872 LECA',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDayOfTheJackalId,
+                'call_number' => '823.0872 FORS',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theHuntForRedOctoberId,
+                'call_number' => '813.0872 CLAN',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $jurassicParkId,
+                'call_number' => '813.08762 CRIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theAndromedaStrainId,
+                'call_number' => '813.08762 CRIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $sphereId,
+                'call_number' => '813.08762 CRIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $timelineId,
+                'call_number' => '813.08762 CRIC',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $worldWarZId,
+                'call_number' => '813.08738 BROO',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theOnlyGoodIndiansId,
+                'call_number' => '813.08738 JONE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $aHeadFullOfGhostsId,
+                'call_number' => '813.08738 TREM',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $birdBoxId,
+                'call_number' => '813.08738 MALE',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $rosemarysBabyId,
+                'call_number' => '813.08738 LEVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theStepfordWivesId,
+                'call_number' => '813.0872 LEVI',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $somethingWickedThisWayComesId,
+                'call_number' => '813.08766 BRAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theMartianChroniclesId,
+                'call_number' => '813.08762 BRAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theIllustratedManId,
+                'call_number' => '813.08762 BRAD',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $leavesOfGrassId,
+                'call_number' => '811.3 WHIT',
+                'status' => 'available',
+            ]);
+
+            DB::table('book_copies')->insert([
+                'book_id' => $theDivineComedyId,
+                'call_number' => '851.1 ALIG',
+                'status' => 'available',
+            ]);
+                
+            // =============
             // Book Copies
             // -------------
 
