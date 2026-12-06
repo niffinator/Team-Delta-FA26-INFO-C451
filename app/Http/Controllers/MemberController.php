@@ -12,22 +12,49 @@ class MemberController extends Controller
 {
     public function index(Request $request)
     {
-        $search = trim((string) $request->query('search', ''));
+        // Retrieve the member search term
+        $searchInput = $request->query('search', '');
 
+        $search = is_string($searchInput)
+            ? trim($searchInput)
+            : '';
+
+        // Build the member search query
         $members = Member::query()
+
             ->when($search !== '', function ($query) use ($search) {
+
                 $query->where(function ($query) use ($search) {
+
+                    // Search general member information
                     $query->where('first_name', 'like', "%{$search}%")
                         ->orWhere('last_name', 'like', "%{$search}%")
                         ->orWhere('email', 'like', "%{$search}%")
                         ->orWhere('phone', 'like', "%{$search}%");
+
+                    // Allow exact Member ID searches
+                    if (ctype_digit($search)) {
+
+                        $query->orWhere('member_id', $search);
+
+                    }
+
                 });
+
             })
+
+            // Maintain a consistent result order
             ->orderBy('last_name')
             ->orderBy('first_name')
+            ->orderBy('member_id')
+
+            // Retrieve 10 records per page
             ->paginate(10)
+
+            // Preserve search information when changing pages
             ->withQueryString();
 
+        // Send the search results to the Members view
         return view('members.index', compact('members', 'search'));
     }
 

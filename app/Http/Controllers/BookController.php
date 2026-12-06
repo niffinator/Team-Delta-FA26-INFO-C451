@@ -90,7 +90,7 @@ class BookController extends Controller
                     $bookField,
                     $copyStatus
                 )
-                ->simplePaginate(
+                ->paginate(
                     10,
                     ['*'],
                     'copy_page',

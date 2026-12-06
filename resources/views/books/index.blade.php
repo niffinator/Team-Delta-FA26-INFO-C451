@@ -4,177 +4,333 @@
 
 @section('content')
 
-    <h2> Book Information </h2>
+    <div class="container text-start mt-4">
 
-    {{-- Display book creation confirmation --}}
-    @if (session('success'))
-        <div class="alert alert-success" role="alert">
-            {{ session('success') }}
-        </div>
-    @endif
+        {{-- Page heading and authorized actions --}}
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
 
-    {{-- Allow librarians to add new books --}}
-    @can('manage-books')
-        <div class="mb-3">
-            <a href="{{ route('books.create') }}" class="btn btn-primary">
-                Add a Book
-            </a>
-        </div>
-    @endcan
+            <h2 class="mb-0">Book Information</h2>
 
-    <p>Here you can browse our book collection to assist an inquisitive member.</p>
+            @can('manage-books')
+                <a href="{{ route('books.create') }}"
+                   class="btn btn-primary">
+                    Add a Book
+                </a>
+            @endcan
 
-    {{-- Display any validation errors from BookController --}}
-    @if ($searchErrors->any())
-        <div role="alert">
-            <strong>Please correct the following errors:</strong>
-
-            <ul>
-                @foreach ($searchErrors->all() as $error)
-                    <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-            
-        </div>
-    @endif
-
-    <h3>Find a Book Copy</h3>
-
-    <form method="GET" action="{{ route('books.index') }}">
-
-        <input type="hidden" name="book_search_action" value="1">
-
-        {{-- Select the field to search by --}}
-        <div>
-            <label for="book_field">Search by:</label>
-
-            <select id="book_field" name="book_field">
-                <option value="title" @selected($bookField === 'title')>Title</option>
-
-                <option value="author" @selected($bookField === 'author')>Author</option>
-
-                <option value="isbn" @selected($bookField === 'isbn')>ISBN</option>
-
-                <option value="genre" @selected($bookField === 'genre')>Genre</option>
-
-                <option value="book_id" @selected($bookField === 'book_id')>Book ID</option>
-
-                <option value="copy_id" @selected($bookField === 'copy_id')>Copy ID</option>
-
-                <option value="call_number" @selected($bookField === 'call_number')>Call Number</option>
-            </select>
         </div>
 
-        {{-- Search input for the selected book field --}}
-        <div>
-            <label for="book_search">Book Search:</label>
+        <p>
+            Here you can browse our book collection
+            to assist an inquisitive member.
+        </p>
 
-            <input
-                type="search"
-                id="book_search"
-                name="book_search"
-                value="{{ $bookSearch }}"
-                maxlength="150"
-                placeholder="Enter search here..."
-                required
-            >
-        </div>
+        {{-- Display book creation confirmation --}}
+        @if (session('success'))
 
-        <div>
-            <label for="copy_status">Copy Status:</label>
+            <div class="alert alert-success" role="status">
+                {{ session('success') }}
+            </div>
 
-            <select id="copy_status" name="copy_status">
-                <option value="" @selected($copyStatus === '')>Any Status</option>
+        @endif
 
-                <option value="available" @selected($copyStatus === 'available')>Available</option>
+        {{-- Display search validation errors --}}
+        @if ($searchErrors->any())
 
-                {{-- The controller converts checked_out to the database value 'checked out' --}}
-                <option value="checked_out" @selected($copyStatus === 'checked_out')>Checked Out</option>
-            </select>
-        </div>
+            <div class="alert alert-danger" role="alert">
 
-        <button type="submit">Search for Books</button>
+                <strong>Please correct the following errors:</strong>
 
-    </form>
+                <ul class="mb-0 mt-2">
 
-    {{-- Allow the user to clear their current search --}}
-    <p>
-        <a href="{{ route('books.index') }}">Clear Search</a>
-    </p>
-
-    @if ($bookCopies !== null)
-
-        @if ($bookCopies->isEmpty())
-
-            <p role="status">
-                No matching book copies were found.
-                Try another search term or change the status filter.
-            </p>
-
-        @else
-
-            <table>
-                <caption>Book copy search results</caption>
-
-                <thead>
-                    <tr>
-                        <th scope="col">Book ID</th>
-                        <th scope="col">Copy ID</th>
-                        <th scope="col">Title</th>
-                        <th scope="col">Author</th>
-                        <th scope="col">ISBN</th>
-                        <th scope="col">Call Number</th>
-                        <th scope="col">Availability</th>
-                    </tr>
-                </thead>
-
-                {{-- Display each matching physical copy separately --}}
-                <tbody>
-                    @foreach ($bookCopies as $copy)
-                        <tr>
-                            <td>{{ $copy->book_id }}</td>
-
-                            <td>{{ $copy->copy_id }}</td>
-
-                            <td>{{ $copy->book->title }}</td>
-
-                            <td>{{ $copy->book->author }}</td>
-
-                            <td>{{ $copy->book->ISBN }}</td>
-
-                            <td>{{ $copy->call_number }}</td>
-
-                            <td>{{ $copy->status }}</td>
-                        </tr>
+                    @foreach ($searchErrors->all() as $error)
+                        <li>{{ $error }}</li>
                     @endforeach
-                </tbody>
-            </table>
+
+                </ul>
+
+            </div>
 
         @endif
 
-        {{-- Pagination & displays 10 book copies per page --}}
-        @if ($bookCopies->previousPageUrl() || $bookCopies->hasMorePages())
+        {{-- BOOK SEARCH --}}
+        <section class="card mb-4"
+                 aria-labelledby="book-search-heading">
 
-            <nav aria-label="Book copy result pages">
+            <div class="card-body">
 
-                @if ($bookCopies->previousPageUrl())
-                    <a href="{{ $bookCopies->previousPageUrl() }}">
-                        Previous Copies
-                    </a>
+                <h3 class="h5 card-title" id="book-search-heading">
+                    Search for Books
+                </h3>
+
+                <form method="GET"
+                      action="{{ route('books.index') }}">
+
+                    <input type="hidden"
+                           name="book_search_action"
+                           value="1">
+
+                    {{-- Search input --}}
+                    <div class="mb-3">
+
+                        <label for="book_search" class="form-label">
+                            Book Information
+                        </label>
+
+                        <input
+                            type="search"
+                            class="form-control"
+                            id="book_search"
+                            name="book_search"
+                            value="{{ $bookSearch }}"
+                            maxlength="150"
+                            placeholder="Enter book information"
+                            required
+                        >
+
+                    </div>
+
+                    {{-- Search filters --}}
+                    <div class="row g-3 mb-3">
+
+                        <div class="col-md-6">
+
+                            <label for="book_field" class="form-label">
+                                Search By
+                            </label>
+
+                            <select id="book_field"
+                                    name="book_field"
+                                    class="form-select">
+
+                                <option value="title"
+                                    @selected($bookField === 'title')>
+                                    Title
+                                </option>
+
+                                <option value="author"
+                                    @selected($bookField === 'author')>
+                                    Author
+                                </option>
+
+                                <option value="isbn"
+                                    @selected($bookField === 'isbn')>
+                                    ISBN
+                                </option>
+
+                                <option value="genre"
+                                    @selected($bookField === 'genre')>
+                                    Genre
+                                </option>
+
+                                <option value="book_id"
+                                    @selected($bookField === 'book_id')>
+                                    Book ID
+                                </option>
+
+                                <option value="copy_id"
+                                    @selected($bookField === 'copy_id')>
+                                    Copy ID
+                                </option>
+
+                                <option value="call_number"
+                                    @selected($bookField === 'call_number')>
+                                    Call Number
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <label for="copy_status" class="form-label">
+                                Copy Status
+                            </label>
+
+                            <select id="copy_status"
+                                    name="copy_status"
+                                    class="form-select">
+
+                                <option value=""
+                                    @selected($copyStatus === '')>
+                                    Any Status
+                                </option>
+
+                                <option value="available"
+                                    @selected($copyStatus === 'available')>
+                                    Available
+                                </option>
+
+                                <option value="checked_out"
+                                    @selected($copyStatus === 'checked_out')>
+                                    Checked Out
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    {{-- Search actions --}}
+                    <div class="d-flex flex-wrap gap-2">
+
+                        <button type="submit" class="btn btn-primary">
+                            Search Books
+                        </button>
+
+                        <a href="{{ route('books.index') }}"
+                           class="btn btn-secondary">
+                            Clear Search
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        {{-- BOOK SEARCH RESULTS --}}
+        <section class="card mb-4"
+                 aria-labelledby="book-results-heading">
+
+            <div class="card-body">
+
+                <h3 class="h5 card-title" id="book-results-heading">
+                    Book Search Results
+                </h3>
+
+                @if ($bookCopies === null)
+
+                    <div class="alert alert-info mb-0" role="status">
+
+                        Enter book information above to search
+                        the library's collection.
+
+                    </div>
+
+                @elseif ($bookCopies->isEmpty())
+
+                    <div class="alert alert-info mb-3" role="status">
+
+                        No book copies were found on this page.
+                        Try another search or return to a previous page.
+
+                    </div>
+
+                @else
+
+                    {{-- Identify the current search --}}
+                    <p>
+                        Search results for
+                        <strong>{{ $bookSearch }}</strong>
+                    </p>
+
+                    {{-- Display the results table --}}
+                    <div class="table-responsive">
+
+                        <table class="table table-striped table-hover align-middle">
+
+                            <caption class="visually-hidden">
+                                Matching book copies
+                            </caption>
+
+                            <thead class="table-light">
+
+                                <tr>
+                                    <th scope="col">Book ID</th>
+                                    <th scope="col">Copy ID</th>
+                                    <th scope="col">Title</th>
+                                    <th scope="col">Author</th>
+                                    <th scope="col">ISBN</th>
+                                    <th scope="col">Genre</th>
+                                    <th scope="col">Call Number</th>
+                                    <th scope="col">Availability</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                @foreach ($bookCopies as $copy)
+
+                                    <tr>
+
+                                        <td>{{ $copy->book_id }}</td>
+
+                                        <td>{{ $copy->copy_id }}</td>
+
+                                        <td>{{ $copy->book->title }}</td>
+
+                                        <td>{{ $copy->book->author }}</td>
+
+                                        <td>{{ $copy->book->ISBN }}</td>
+
+                                        <td>{{ $copy->book->genre }}</td>
+
+                                        <td>{{ $copy->call_number }}</td>
+
+                                        <td>
+
+                                            @if ($copy->status === 'available')
+
+                                                <span class="badge bg-success">
+                                                    Available
+                                                </span>
+
+                                            @elseif ($copy->status === 'checked out')
+
+                                                <span class="badge bg-secondary">
+                                                    Checked Out
+                                                </span>
+
+                                            @else
+
+                                                <span class="badge bg-secondary">
+                                                    {{ ucfirst($copy->status) }}
+                                                </span>
+
+                                            @endif
+
+                                        </td>
+
+                                    </tr>
+
+                                @endforeach
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
                 @endif
 
-                <span>Page {{ $bookCopies->currentPage() }}</span>
+                {{-- Pagination controls --}}
+                @if ($bookCopies !== null && $bookCopies->hasPages())
 
-                @if ($bookCopies->hasMorePages())
-                    <a href="{{ $bookCopies->nextPageUrl() }}">
-                        Next Copies
-                    </a>
+                    <div class="mt-3">
+
+                        {{ $bookCopies->onEachSide(1)->links() }}
+
+                    </div>
+
+                @elseif ($bookCopies !== null && !$bookCopies->isEmpty())
+
+                    <p class="small text-muted mb-0">
+                        Showing {{ $bookCopies->total() }}
+                        matching book copies
+                    </p>
+
                 @endif
 
-            </nav>
+            </div>
 
-        @endif
+        </section>
 
-    @endif
+    </div>
 
 @endsection

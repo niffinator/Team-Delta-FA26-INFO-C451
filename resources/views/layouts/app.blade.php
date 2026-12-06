@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>@yield('title', 'Book WRMS')</title>
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @vite(['resources/sass/app.scss', 'resources/js/app.js'])
 </head>
 
 <body>
@@ -27,18 +27,14 @@
                 {{-- Display navigation links based on user permissions --}}
                 @can('access-library')
                     <nav aria-label="Main Navigation" role="navigation" class="nav" id="main-navigation">
-                        <a href="{{ url('/') }}">Home</a> |
-                        <a href="{{ route('books.index') }}">Books</a> |
+                        <a href="{{ url('/') }}">Home</a> &nbsp;|&nbsp;
+                        <a href="{{ route('books.index') }}">Books</a> &nbsp;|&nbsp;
                         <a href="{{ route('members.index')}}">Members</a>
 
                         @can('process-circulation')
-                        | <a href="{{ route('checkout.index') }}">Check Out</a>
-                        | <a href="{{ route('returns.index') }}">Return Books</a>
-                        | <a href="{{ route('holds.index') }}">Holds</a>
-                        @endcan
-
-                        @can('run-reports')
-                            | <a href="{{ route('reports.index') }}">Reports</a>
+                        &nbsp;|&nbsp; <a href="{{ route('checkout.index') }}">Check Out</a>
+                        &nbsp;|&nbsp; <a href="{{ route('returns.index') }}">Return Books</a>
+                        &nbsp;|&nbsp; <a href="{{ route('holds.index') }}">Holds</a>
                         @endcan
                     </nav>
                 @endcan
