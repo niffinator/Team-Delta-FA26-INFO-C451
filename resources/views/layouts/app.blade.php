@@ -36,10 +36,6 @@
                         &nbsp;|&nbsp; <a href="{{ route('returns.index') }}">Return Books</a>
                         &nbsp;|&nbsp; <a href="{{ route('holds.index') }}">Holds</a>
                         @endcan
-
-                        @can('run-reports')
-                            &nbsp;|&nbsp; <a href="{{ route('reports.index') }}">Reports</a>
-                        @endcan
                     </nav>
                 @endcan
 

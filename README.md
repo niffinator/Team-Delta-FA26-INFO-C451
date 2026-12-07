@@ -1,6 +1,6 @@
 # Book WRMS: A Web-Based Records Management System for Libraries
 
-Team Delta â€” FA26 INFO-C451
+Team Delta FA26 INFO-C451
 Nicholas Raines, Jennifer Rose, Bryit Sumner, Trinity Young
 
 ## System Setup

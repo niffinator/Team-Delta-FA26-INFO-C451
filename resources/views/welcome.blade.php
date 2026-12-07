@@ -20,9 +20,8 @@
         This is a system built to operate within a small library operation. We currently support:
     </p>
             <ul>Extensive catalog search via the Books page</ul>
-            <ul>A Members search page with no content</ul>
+            <ul>A page for searching Members for this library system</ul>
             <ul>A functioning and error-handling Check Out page</ul>
             <ul>A functioning and error-handling Holds page</ul>
-            <ul>A Reports page with no content</ul>
 
 @endsection
