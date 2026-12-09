@@ -20,34 +20,11 @@ class MemberController extends Controller
             ? trim($searchInput)
             : '';
 
-        // Build the member search query
-        $members = Member::query()
+        $memberSearchService = app(MemberSearchService::class);
 
-            ->when($search !== '', function ($query) use ($search) {
-
-                $query->where(function ($query) use ($search) {
-
-                    // Search general member information
-                    $query->where('first_name', 'like', "%{$search}%")
-                        ->orWhere('last_name', 'like', "%{$search}%")
-                        ->orWhere('email', 'like', "%{$search}%")
-                        ->orWhere('phone', 'like', "%{$search}%");
-
-                    // Allow exact Member ID searches
-                    if (ctype_digit($search)) {
-
-                        $query->orWhere('member_id', $search);
-
-                    }
-
-                });
-
-            })
-
-            // Maintain a consistent result order
-            ->orderBy('last_name')
-            ->orderBy('first_name')
-            ->orderBy('member_id')
+        // Search members and paginate the results
+        $members = $memberSearchService
+            ->searchMembers($search)
 
             // Retrieve 10 records per page
             ->paginate(10)

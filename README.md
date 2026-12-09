@@ -95,9 +95,16 @@ php -v
 - Password: 54321
 
 ## Sample Books
-
-- Book ID: 1
+- Book ID: 4
 - Copy ID: 1
+- Title: Dune
+- Author: Frank Herbert
+- ISBN: 9780441172719
+- Call Number: 813.08762 HERB
+- Availability: available
+-----
+- Book ID: 1
+- Copy ID: 501
 - Title: The Hobbit
 - Author: J.R.R. Tolkien
 - ISBN: 9780547928227
@@ -105,7 +112,7 @@ php -v
 - Availability: available
 -----
 - Book ID: 1
-- Copy ID: 2
+- Copy ID: 502
 - Title: The Hobbit
 - Author: J.R.R. Tolkien
 - ISBN: 9780547928227
@@ -113,7 +120,7 @@ php -v
 - Availability: available
 -----
 - Book ID: 1
-- Copy ID: 3
+- Copy ID: 503
 - Title: The Hobbit
 - Author: J.R.R. Tolkien
 - ISBN: 9780547928227
@@ -121,7 +128,7 @@ php -v
 - Availability: available
 -----
 - Book ID: 2
-- Copy ID: 4
+- Copy ID: 504
 - Title: Wheel of Time: The Eye of the World
 - Author: Robert Jordan
 - ISBN: 9781250768681
@@ -129,15 +136,22 @@ php -v
 - Availability: checked out
 -----
 - Book ID: 3
-- Copy ID: 5
+- Copy ID: 505
 - Title: Neuromancer
 - Author: William Gibson
 - ISBN: 9780441007462
 - Call Number: SF GIBSON
 - Availability: available
+-----
+- Book ID: 50
+- Copy ID: 47
+- Title: Parable of the Sower
+- Author: Octavia E. Butler
+- ISBN: 9781538732182
+- Call Number: 813.08762 BUTL
+- Availability: available
 
 ## Sample Members
-
 - Member ID: 1
 - Member Name: John Books
 - Email: john.books@fake.com

@@ -71,6 +71,7 @@
                             name="search"
                             value="{{ $search }}"
                             placeholder="Enter Member ID, name, email, or phone"
+                            required
                         >
 
                     </div>
